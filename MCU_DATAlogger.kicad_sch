@@ -2,8 +2,13 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 61421ca0-c7bd-4c3e-bb25-bc378fbf9196)
+	(uuid "61421ca0-c7bd-4c3e-bb25-bc378fbf9196")
 	(paper "A4")
+	(title_block
+		(title "MCU_DATALOGGER")
+		(date "2026-07-07")
+		(rev "1")
+	)
 	(lib_symbols)
 	(sheet_instances
 		(path "/"
