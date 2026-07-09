@@ -1,3 +1,18 @@
+# KiCad cache
 fp-info-cache
-MCU_DATAlogger~backups/*
-MCU_DATAloggerGerber/*
+
+# KiCad lock files
+*.lck
+
+# KiCad backup folders
+*-backups/
+
+# Gerber output
+Gerber/
+*Gerber*/
+
+# VS Code history
+.history/
+
+# KiCad local settings
+*.kicad_prl
