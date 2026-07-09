@@ -16,3 +16,5 @@ Gerber/
 
 # KiCad local settings
 *.kicad_prl
+
+.DS_Store

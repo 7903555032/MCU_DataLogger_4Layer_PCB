@@ -281,11 +281,14 @@
         "wire_width": 6
       },
       {
+        "bus_width": 12,
+        "line_style": 0,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "tuning_profile": ""
+        "tuning_profile": "",
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -433,7 +436,7 @@
     ]
   ],
   "text_variables": {
-    "project_name": "MCU Datalogger 3ith memory clock"
+    "project_name": "MCU Datalogger with memory and  clock"
   },
   "tuning_profiles": {
     "meta": {
