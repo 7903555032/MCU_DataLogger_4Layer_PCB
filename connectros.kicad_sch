@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "3e17f4fb-f62b-434d-a350-152b8e01f5bf")
+	(uuid "9e24937c-e92e-4db3-98bb-738361a555be")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Pin"
@@ -1022,7 +1022,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18139ecb-9883-4d8c-a04d-570d3b1e9772")
-		(property "Reference" "J?"
+		(property "Reference" "J1"
 			(at 133.985 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1100,7 +1100,7 @@
 		(instances
 			(project "MCU_DATAlogger"
 				(path "/61421ca0-c7bd-4c3e-bb25-bc378fbf9196/53fb6661-b957-4007-890b-d98d9aa8cd2d"
-					(reference "J?")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -1117,7 +1117,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22a2647f-6da7-49c5-ab92-0aed111aa958")
-		(property "Reference" "J?"
+		(property "Reference" "J3"
 			(at 159.385 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1195,7 +1195,7 @@
 		(instances
 			(project "MCU_DATAlogger"
 				(path "/61421ca0-c7bd-4c3e-bb25-bc378fbf9196/53fb6661-b957-4007-890b-d98d9aa8cd2d"
-					(reference "J?")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -1212,7 +1212,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35e5b77b-020f-4f3c-920c-94a901664af3")
-		(property "Reference" "J?"
+		(property "Reference" "J4"
 			(at 165.1 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1296,7 +1296,7 @@
 		(instances
 			(project "MCU_DATAlogger"
 				(path "/61421ca0-c7bd-4c3e-bb25-bc378fbf9196/53fb6661-b957-4007-890b-d98d9aa8cd2d"
-					(reference "J?")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -1313,7 +1313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c0ae742-d28d-4768-8564-3009773d42b3")
-		(property "Reference" "J?"
+		(property "Reference" "J2"
 			(at 135.255 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1406,7 +1406,7 @@
 		(instances
 			(project "MCU_DATAlogger"
 				(path "/61421ca0-c7bd-4c3e-bb25-bc378fbf9196/53fb6661-b957-4007-890b-d98d9aa8cd2d"
-					(reference "J?")
+					(reference "J2")
 					(unit 1)
 				)
 			)
