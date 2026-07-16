@@ -4623,6 +4623,16 @@
 		)
 		(uuid "99e19a9b-9fc5-43dd-b8c4-58b8a94685b5")
 	)
+	(label "Vcc"
+		(at 254 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9ed2206d-84bf-4cd0-bea2-2ff5b1511e88")
+	)
 	(label "D2"
 		(at 229.87 45.72 0)
 		(effects
