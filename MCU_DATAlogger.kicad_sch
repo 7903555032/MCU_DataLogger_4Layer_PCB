@@ -4583,6 +4583,16 @@
 		)
 		(uuid "86734a2d-c439-4495-b370-d44ad6db3685")
 	)
+	(label "Abc123"
+		(at 185.42 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8cbbd84d-1c8a-4f96-8ecb-271b0238e70e")
+	)
 	(label "MISO"
 		(at 199.39 50.8 180)
 		(effects
