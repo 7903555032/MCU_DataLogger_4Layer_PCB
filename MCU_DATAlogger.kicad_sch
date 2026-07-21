@@ -3055,6 +3055,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 153.67) (xy 210.82 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04830a8a-1ab4-4fb8-a623-0b5ee18d50a6")
+	)
+	(wire
+		(pts
 			(xy 92.71 45.72) (xy 92.71 49.53)
 		)
 		(stroke
@@ -3132,16 +3142,6 @@
 			(type default)
 		)
 		(uuid "0ff5bfe3-5d0a-45a2-a7b7-e8d14809137f")
-	)
-	(wire
-		(pts
-			(xy 242.57 24.13) (xy 242.57 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1059c0b1-7654-49c4-8293-0272e6c7f785")
 	)
 	(polyline
 		(pts
@@ -3332,16 +3332,6 @@
 			(type default)
 		)
 		(uuid "40e33373-2c06-472b-8c9a-2c240ae21183")
-	)
-	(wire
-		(pts
-			(xy 203.2 148.59) (xy 210.82 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42f8d6ea-4059-4fb6-8f3f-6b33eef22628")
 	)
 	(wire
 		(pts
@@ -3943,6 +3933,16 @@
 		)
 		(uuid "ae126c32-d1bc-4189-8db5-f53fcdfd04d9")
 	)
+	(wire
+		(pts
+			(xy 203.2 147.32) (xy 210.82 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b29eed88-a61a-44e0-b3f5-f3cf2e789d72")
+	)
 	(polyline
 		(pts
 			(xy 148.59 106.68) (xy 148.59 149.86)
@@ -4323,6 +4323,16 @@
 		)
 		(uuid "070b762a-6cbb-4080-b5fa-97ca5e9f75d9")
 	)
+	(label "SCL"
+		(at 54.61 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0888303a-c930-476b-a6ad-2bb0d3db4872")
+	)
 	(label "D6"
 		(at 161.29 133.35 180)
 		(effects
@@ -4403,16 +4413,6 @@
 		)
 		(uuid "2f57b83e-e42c-48b2-8f7a-4bbd84f93086")
 	)
-	(label "SCK"
-		(at 210.82 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "36201c47-1a74-4294-94ee-7ec2034f1529")
-	)
 	(label "Vcc"
 		(at 59.69 128.27 180)
 		(effects
@@ -4423,7 +4423,7 @@
 		)
 		(uuid "3812a9b5-40f2-4f75-b9cb-490b22965e41")
 	)
-	(label "SCK"
+	(label "SCL"
 		(at 199.39 76.2 180)
 		(effects
 			(font
@@ -4453,6 +4453,16 @@
 		)
 		(uuid "4402f126-1970-4f16-88cc-2f23e20bca41")
 	)
+	(label "SCK"
+		(at 210.82 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "47bf613c-6dd4-4318-b7d0-4061d7f8c0ce")
+	)
 	(label "RX"
 		(at 210.82 124.46 0)
 		(effects
@@ -4463,6 +4473,16 @@
 		)
 		(uuid "4d9dde90-a97d-4173-96c3-3bc5942cda4c")
 	)
+	(label "SCL"
+		(at 80.01 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4e901e62-4d74-42ab-8683-aab5ad8f0274")
+	)
 	(label "SDA"
 		(at 199.39 73.66 180)
 		(effects
@@ -4472,16 +4492,6 @@
 			(justify right bottom)
 		)
 		(uuid "4fd41341-3916-4c66-8fb0-087bde5bc760")
-	)
-	(label "SCK"
-		(at 127 139.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "520f46d6-7998-4b13-8970-03e2e4073974")
 	)
 	(label "SDA"
 		(at 210.82 140.97 0)
@@ -4543,6 +4553,16 @@
 		)
 		(uuid "6a308426-b029-455b-a3f4-c3c22df76fd7")
 	)
+	(label "SCL"
+		(at 114.3 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "767d2de2-b9dd-4f5b-a594-a2425e256e54")
+	)
 	(label "D8"
 		(at 199.39 40.64 180)
 		(effects
@@ -4563,15 +4583,15 @@
 		)
 		(uuid "7ff57c6f-0b05-4dc6-b04b-a2b532677818")
 	)
-	(label "SCK"
-		(at 80.01 130.81 0)
+	(label "SCL"
+		(at 210.82 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "804d1b2b-eca0-4866-9a37-e593c55a24a2")
+		(uuid "8539f296-04c9-47dd-9df3-946fb4a5d352")
 	)
 	(label "D5"
 		(at 161.29 124.46 180)
@@ -4582,6 +4602,16 @@
 			(justify right bottom)
 		)
 		(uuid "86734a2d-c439-4495-b370-d44ad6db3685")
+	)
+	(label "Abc123"
+		(at 185.42 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8cbbd84d-1c8a-4f96-8ecb-271b0238e70e")
 	)
 	(label "MISO"
 		(at 199.39 50.8 180)
@@ -4703,16 +4733,6 @@
 		)
 		(uuid "c0fd9c28-41af-495c-96da-c2258f36ca3a")
 	)
-	(label "SCK"
-		(at 54.61 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ce32ca3c-eee2-47eb-82b9-7b73146e5ea4")
-	)
 	(label "RX"
 		(at 229.87 40.64 0)
 		(effects
@@ -4722,6 +4742,16 @@
 			(justify left bottom)
 		)
 		(uuid "ce6eddc2-21ba-44bf-82a7-07a1b0f799c4")
+	)
+	(label "SCL"
+		(at 127 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cf1ee2a1-6f87-4fde-9cde-da6ec18b8e50")
 	)
 	(label "D4"
 		(at 229.87 50.8 0)
@@ -4772,16 +4802,6 @@
 			(justify left bottom)
 		)
 		(uuid "f3156ea3-ec36-4cc7-90bc-c41388ee6301")
-	)
-	(label "SCK"
-		(at 114.3 130.81 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fad090f9-547a-44f4-8f25-6af3d22aab6e")
 	)
 	(label "MOSI"
 		(at 199.39 48.26 180)
@@ -5492,84 +5512,6 @@
 			(project "MCU_DATAlogger"
 				(path "/61421ca0-c7bd-4c3e-bb25-bc378fbf9196"
 					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 242.57 24.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "32dadd45-036f-4b99-9509-0bfd8e188d2b")
-		(property "Reference" "#FLG01"
-			(at 242.57 22.225 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 242.57 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 242.57 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 242.57 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a907db5e-3daa-4de9-97e8-e0ff647e4969")
-		)
-		(instances
-			(project "MCU_DATAlogger"
-				(path "/61421ca0-c7bd-4c3e-bb25-bc378fbf9196"
-					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -8567,16 +8509,6 @@
 				(justify right)
 			)
 		)
-		(pin "SCK" passive
-			(at 203.2 148.59 0)
-			(uuid "86d94a55-9719-4def-b437-926980f91e48")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "SDA" bidirectional
 			(at 203.2 140.97 0)
 			(uuid "1d732c23-8ceb-4a86-b660-f021b3e81fd0")
@@ -8605,6 +8537,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "SCK" passive
+			(at 203.2 147.32 0)
+			(uuid "8f79245e-798d-40ea-8866-49d667661e39")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL" passive
+			(at 203.2 153.67 0)
+			(uuid "9e3b740f-a23d-4161-8add-6ea6c3ef0939")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
