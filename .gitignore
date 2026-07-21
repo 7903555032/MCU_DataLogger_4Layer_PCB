@@ -18,3 +18,5 @@ Gerber/
 *.kicad_prl
 
 .DS_Store
+2_Layer_MCU_DATAlogger_Gerber/*
+4_Layer_MCU_DATAlogger_Gerber/*
